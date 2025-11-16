@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ToDos</string>
+    <string name="delete">Delete</string>
+    <string name="delete_icon">delete icon</string>
+</resources>
